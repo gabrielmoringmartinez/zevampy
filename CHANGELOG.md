@@ -9,6 +9,14 @@ All notable changes to this project will be documented in this file, following [
 
 ## [Unreleased]
 
+## [2.0.1] – 2026-12-14
+
+### Changed
+
+- Revised the JOSS manuscript to use British English consistently and removed a redundant sentence about the GitHub repository.
+- Removed the summary banner from Figure 1 and clarified in the caption that the plots are schematic.
+- Expanded the AI usage disclosure to identify OpenAI’s `gpt-image` model (version 2.0) as the tool used to generate Figure 1.
+
 ## [2.0.0] – 2026-09-04
 
 ZEVAMPY 2.0.0 is a major refactoring of the software from its original research-application-oriented implementation into a more reusable and configurable vehicle stock turnover framework. The release introduces a generalized survival-rate architecture, powertrain-specific survival assumptions, an independently modelled total fleet denominator, improved command-line workflows, and substantially expanded testing and documentation.
@@ -152,7 +160,8 @@ ZEVAMPY 2.0.0 is a major refactoring of the software from its original research-
 
 ---
 
-[Unreleased]: https://github.com/gabrielmoringmartinez/zevampy/compare/v2.0.0...HEAD
+[Unreleased]: https://github.com/gabrielmoringmartinez/zevampy/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/gabrielmoringmartinez/zevampy/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/gabrielmoringmartinez/zevampy/compare/v1.2.5...v2.0.0
 [1.2.5]: https://github.com/gabrielmoringmartinez/zevampy/compare/v1.1.2...v1.2.5
 [1.1.2]: https://github.com/gabrielmoringmartinez/zevampy/compare/v1.1.1...v1.1.2
