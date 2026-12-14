@@ -1125,11 +1125,11 @@ If you use ZEVAMPY in academic work, please cite the software publication below.
 
 ### Software citation
 
-Möring-Martínez, G. (2026). "ZEVAMPY: Zero-Emission Vehicle Adoption Model in Python." *Journal of Open Source Software*, XX(XXX), XXXX. [doi:XX.XXXXX/joss.XXXXX](doi:XX.XXXXX/joss.XXXXX), [https://doi:XX.XXXXX/joss.XXXXX](https://doi:XX.XXXXX/joss.XXXXX)
+Möring-Martínez, G. (2026). "ZEVAMPY: A Python framework for vehicle stock turnover and zero-emission vehicle adoption modelling." *Journal of Open Source Software*, XX(XXX), XXXX. [doi:XX.XXXXX/joss.XXXXX](doi:XX.XXXXX/joss.XXXXX), [https://doi:XX.XXXXX/joss.XXXXX](https://doi:XX.XXXXX/joss.XXXXX)
 ```bibtex
 @article{MoringMartinez2025ZEVAMPY,
   author = {M{\"o}ring-Martínez, Gabriel},
-  title = {{ZEVAMPY}: Zero-Emission Vehicle Adoption Model in {Python}},
+  title = {{ZEVAMPY}: A {Python} framework for vehicle stock turnover and zero-emission vehicle adoption modelling},
   year = {2026},
   doi = {10.21105/joss.XXXXX},
   url = {https://doi.org/XX.XXXXX/joss.XXXXX},
