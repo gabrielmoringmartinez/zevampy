@@ -72,7 +72,7 @@ OpenAI ChatGPT was used during the development and revision of ZEVAMPY as an ass
 
 The paper was written by the author. ChatGPT was used to improve wording, clarity, and structure of text drafted by the author, rather than to generate the scientific content or conclusions. All AI-assisted text was reviewed and edited by the author.
 
-OpenAI’s gpt-image model (version 2.0) generated the workflow illustration in \autoref{figure1}. OpenAI Codex assisted with the final copy-edit and the figure layout.
+OpenAI’s gpt-image model (version 2.0) generated the workflow illustration in \autoref{figure1}.
 
 The author retains full responsibility for the design, implementation, scientific content, validation, and conclusions presented in the software and paper.
 
